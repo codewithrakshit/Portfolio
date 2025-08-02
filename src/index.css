@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal dark theme design system for Rakshit's personal site
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light theme */
+    --background: 0 0% 100%;
+    --foreground: 222 14% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 14% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 14% 8%;
+
+    --primary: 222 14% 8%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 14% 8%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 20.2% 45%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 14% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 222 14% 8%;
+
+    --radius: 0.5rem;
+
+    /* Text variants */
+    --text-dimmed: 215 16% 47%;
+    --text-subtle: 215 16% 35%;
+    
+    /* Hover states */
+    --hover-subtle: 210 40% 94%;
+    
+    /* Brand color for name */
+    --brand-primary: 238 73% 63%;
+    
+    /* Transitions */
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    /* Dark theme */
+    --background: 222 14% 8%;
+    --foreground: 210 40% 94%;
+
+    --card: 222 14% 10%;
+    --card-foreground: 210 40% 94%;
+
+    --popover: 222 14% 10%;
+    --popover-foreground: 210 40% 94%;
+
+    --primary: 210 40% 94%;
+    --primary-foreground: 222 14% 8%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 210 40% 94%;
+
+    --muted: 220 13% 18%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 220 13% 20%;
+    --accent-foreground: 210 40% 94%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 13% 18%;
+    --input: 220 13% 18%;
+    --ring: 210 40% 94%;
+
+    --text-dimmed: 220 13% 55%;
+    --text-subtle: 220 13% 70%;
+    
+    --hover-subtle: 220 13% 15%;
+    
+    --brand-primary: 238 73% 73%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+  }
+  
+  /* Custom scroll bar for dark theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted));
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
